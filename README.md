@@ -118,3 +118,5 @@ Structured JSON-lines, one entry per login attempt:
 ![Login Page](.samples/login-page.png "Login Page")
 
 ![Terminal](.samples/terminal.png "Terminal")
+
+![Shortcuts](.samples/shortcuts.png "Shortcuts")
