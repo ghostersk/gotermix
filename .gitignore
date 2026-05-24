@@ -1,6 +1,7 @@
 test/
 upload/
 gotermix
+gotermix.log
 *.json
 *.key
 test*
