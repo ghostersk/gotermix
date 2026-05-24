@@ -106,11 +106,12 @@ Structured JSON-lines, one entry per login attempt:
 | `Alt+T` | New tab |
 | `Alt+W` | Close tab |
 | `Alt+Shift+←/→` | Previous / next tab |
-| `Alt+\` | Split pane left/right |
-| `Alt+-` | Split pane top/bottom |
+| `Alt+H` | Split pane left/right |
+| `Alt+V` | Split pane top/bottom |
 | `Alt+X` | Close active pane |
 | `Ctrl+Shift+C` | Copy selection |
 | `Ctrl+V` | Paste |
+| `Ctrl+←/→` | Word backward / forward (shell readline) |
 
 ---
 
