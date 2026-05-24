@@ -60,6 +60,7 @@ type Session struct {
 
 var (
 	initialCwd string
+	shellHome  string // starting directory for new shell sessions
 	nopwMode   bool
 	appCreds   storedCreds
 	authSecret []byte
