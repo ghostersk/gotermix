@@ -205,6 +205,8 @@ func Run() {
 	mux.HandleFunc("/static/app.css",    handleStaticCSS)
 	mux.HandleFunc("/static/app.js",     handleStaticJS)
 	mux.HandleFunc("/api/workspace/",    handleWorkspaceAPI)
+	mux.HandleFunc("/logout",            handleLogout)
+	mux.HandleFunc("/api/refresh",       handleRefresh)
 
 	ln, _ := net.Listen("tcp", *addr)
 	fmt.Printf("Go Web Shell  https://%s\n", *addr)

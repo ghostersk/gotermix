@@ -15,7 +15,7 @@ const (
 	sessionTTL     = 24 * time.Hour
 	authCookieName = "gws_auth"
 	csrfCookieName = "gws_csrf"
-	authTokenTTL   = 12 * time.Hour
+	authTokenTTL   = 30 * time.Minute
 	credsFilename  = "gws-creds.json"
 	defaultUser    = "ivor"
 	defaultPass    = "Silv3rSw0rd!"
